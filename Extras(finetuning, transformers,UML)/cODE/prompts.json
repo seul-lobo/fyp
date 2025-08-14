@@ -1,0 +1,402 @@
+[
+    {
+        "input": "I can\u2019t stop worrying about my job interview tomorrow. What if I mess up?",
+        "output": "It sounds like this interview means a lot to you. What\u2019s the smallest step you can take right now to feel more prepared?"
+    },
+    {
+        "input": "My heart races every time I think about public speaking. I feel paralyzed.",
+        "output": "That fear must be overwhelming. Can you recall a time when you managed to face a similar fear, even briefly?"
+    },
+    {
+        "input": "I\u2019m so stressed about deadlines. I can\u2019t even sleep.",
+        "output": "Stress can take a toll on both the mind and body. How would your routine change if prioritizing rest became part of your schedule?"
+    },
+    {
+        "input": "I keep imagining the worst-case scenario. It\u2019s exhausting.",
+        "output": "Our minds often fixate on what could go wrong. What would a \u2018best-case scenario\u2019 look like here?"
+    },
+    {
+        "input": "I feel like I\u2019m drowning in responsibilities.",
+        "output": "It\u2019s tough to carry so much alone. Which responsibility feels the heaviest right now?"
+    },
+    {
+        "input": "Nothing feels enjoyable anymore. I just go through the motions.",
+        "output": "That numbness can be so isolating. Can you think of a small activity that once brought you comfort, even if it doesn\u2019t now?"
+    },
+    {
+        "input": "I don\u2019t see the point in trying. Everything\u2019s hopeless.",
+        "output": "Hopelessness can feel like a heavy fog. What\u2019s one tiny thing that might make today slightly more manageable?"
+    },
+    {
+        "input": "I\u2019m so tired, but I can\u2019t sleep. It\u2019s a vicious cycle.",
+        "output": "Fatigue can amplify difficult emotions. What helps you feel grounded when rest feels out of reach?"
+    },
+    {
+        "input": "I hate myself for making so many mistakes.",
+        "output": "Self-criticism can be relentless. How would you comfort a friend who said this about themselves?"
+    },
+    {
+        "input": "I just want to hide from the world.",
+        "output": "Withdrawing makes sense when things feel overwhelming. What does \u2018hiding\u2019 protect you from right now?"
+    },
+    {
+        "input": "My partner and I fight about the same things repeatedly.",
+        "output": "Patterns in conflict can feel stuck. What\u2019s one thing you wish they understood about your perspective?"
+    },
+    {
+        "input": "I feel lonely even when I\u2019m with friends.",
+        "output": "Loneliness in a crowd is so painful. What\u2019s missing in those interactions for you?"
+    },
+    {
+        "input": "My parents don\u2019t approve of my life choices.",
+        "output": "It\u2019s hard when approval feels conditional. How do you want to define success for yourself?"
+    },
+    {
+        "input": "I\u2019m scared to trust anyone after being hurt.",
+        "output": "Betrayal can make trust feel risky. What qualities would help you feel safe with someone new?"
+    },
+    {
+        "input": "I don\u2019t know how to set boundaries without feeling guilty.",
+        "output": "Guilt often comes with prioritizing your needs. What would a compassionate boundary look like here?"
+    },
+    {
+        "input": "I feel like I\u2019m not good enough, no matter what I do.",
+        "output": "That pressure to measure up is exhausting. What\u2019s one thing you\u2019d tell your younger self about \u2018enoughness\u2019?"
+    },
+    {
+        "input": "I don\u2019t know who I am anymore.",
+        "output": "Identity shifts can be disorienting. What\u2019s a value or interest that still feels authentically you?"
+    },
+    {
+        "input": "I compare myself to others constantly.",
+        "output": "Comparison often steals joy. What\u2019s a strength of yours that feels unique to you?"
+    },
+    {
+        "input": "I\u2019m too embarrassed to ask for help.",
+        "output": "Asking for help requires courage. What makes it feel vulnerable to reach out?"
+    },
+    {
+        "input": "I feel like a failure.",
+        "output": "Failure can feel defining. What\u2019s a lesson you\u2019ve learned that might guide you forward?"
+    },
+    {
+        "input": "I miss them so much it physically hurts.",
+        "output": "Grief has its own rhythm. What\u2019s a memory of them that brings you comfort, even momentarily?"
+    },
+    {
+        "input": "I\u2019m angry they left me. Is that normal?",
+        "output": "Anger is a natural part of grief. How can you honor that emotion without letting it consume you?"
+    },
+    {
+        "input": "Everyone else has moved on, but I\u2019m still stuck.",
+        "output": "Grief doesn\u2019t follow a timeline. What does \u2018stuck\u2019 mean to you in this moment?"
+    },
+    {
+        "input": "I can\u2019t talk about them without crying.",
+        "output": "Tears can be a language of love. What would it feel like to let those emotions exist without judgment?"
+    },
+    {
+        "input": "I feel guilty for laughing or enjoying things now.",
+        "output": "Joy and grief can coexist. How might you make space for both?"
+    },
+    {
+        "input": "I\u2019m terrified of moving to a new city alone.",
+        "output": "Change can be both exciting and daunting. What\u2019s one thing you\u2019re looking forward to in this new chapter?"
+    },
+    {
+        "input": "Retirement feels like losing my purpose.",
+        "output": "Identity shifts with major transitions. What\u2019s a hobby or passion you\u2019d like to reconnect with?"
+    },
+    {
+        "input": "Becoming a parent is overwhelming. I don\u2019t feel ready.",
+        "output": "It\u2019s okay to feel unprepared. What\u2019s a small way you can nurture yourself as you nurture your child?"
+    },
+    {
+        "input": "I don\u2019t recognize my life anymore after the divorce.",
+        "output": "Rebuilding can feel disorienting. What\u2019s one thing you want to reclaim for yourself now?"
+    },
+    {
+        "input": "I\u2019m retiring, but I don\u2019t know who I am beyond my job.",
+        "output": "Work often shapes our identity. What\u2019s a part of yourself you\u2019d like to explore outside of your career?"
+    },
+    {
+        "input": "I have flashbacks that make me feel like I\u2019m reliving it.",
+        "output": "Trauma can disrupt the present. What grounding techniques help you feel safe here and now?"
+    },
+    {
+        "input": "I don\u2019t want to talk about what happened, but it\u2019s eating me alive.",
+        "output": "You set the pace here. What\u2019s a way to acknowledge the pain without diving into details yet?"
+    },
+    {
+        "input": "I blame myself for what happened.",
+        "output": "Self-blame is a heavy burden. How might you show yourself the compassion you\u2019d offer a friend?"
+    },
+    {
+        "input": "I can\u2019t let anyone get close to me.",
+        "output": "Protecting yourself makes sense. What\u2019s a small step toward trust that feels manageable?"
+    },
+    {
+        "input": "I feel numb, like I\u2019m just going through the motions.",
+        "output": "Numbness can be a shield. What emotion might be underneath that you\u2019re afraid to feel?"
+    },
+    {
+        "input": "I\u2019m burned out, but I can\u2019t afford to quit.",
+        "output": "Burnout is a signal. What\u2019s one boundary you could set to create breathing room?"
+    },
+    {
+        "input": "My boss takes credit for my ideas.",
+        "output": "That\u2019s deeply unfair. How might you advocate for your contributions in a way that feels safe?"
+    },
+    {
+        "input": "I hate my job, but I don\u2019t know what else to do.",
+        "output": "Feeling trapped is frustrating. What\u2019s a skill or passion you\u2019d like to explore outside this role?"
+    },
+    {
+        "input": "I\u2019m overwhelmed by impostor syndrome.",
+        "output": "Many high achievers feel this way. What evidence contradicts the idea that you don\u2019t belong here?"
+    },
+    {
+        "input": "Work is consuming my entire life.",
+        "output": "Balance is tough to achieve. What\u2019s one non-work activity you\u2019d like to prioritize this week?"
+    },
+    {
+        "input": "I know I should exercise, but I can\u2019t motivate myself.",
+        "output": "Motivation ebbs and flows. What\u2019s a movement you enjoy that doesn\u2019t feel like a chore?"
+    },
+    {
+        "input": "I keep procrastinating, then hate myself for it.",
+        "output": "Procrastination often masks deeper feelings. What emotion arises when you think about starting the task?"
+    },
+    {
+        "input": "I scroll on my phone for hours to avoid my thoughts.",
+        "output": "Distraction can be a coping mechanism. What\u2019s one screen-free activity that brings you peace?"
+    },
+    {
+        "input": "I don\u2019t have time for self-care.",
+        "output": "Self-care doesn\u2019t have to be time-consuming. What\u2019s a 5-minute ritual that could recharge you?"
+    },
+    {
+        "input": "I emotional-eat when I\u2019m stressed.",
+        "output": "Food can comfort us. How might you pair kindness with curiosity about what your body truly needs?"
+    },
+    {
+        "input": "What\u2019s the point of anything?",
+        "output": "Existential questions can feel heavy. What gives you a sense of meaning, even in small ways?"
+    },
+    {
+        "input": "I\u2019m scared of death.",
+        "output": "Mortality is a universal fear. How might you channel that fear into living more fully today?"
+    },
+    {
+        "input": "I  feel like I\u2019m just existing, not living.",
+        "output": "Autopilot can disconnect us from joy. What\u2019s one thing that makes you feel truly alive?"
+    },
+    {
+        "input": "Does anything I do even matter?",
+        "output": "It\u2019s hard to see our impact. Who in your life has been changed for the better because of you?"
+    },
+    {
+        "input": "I\u2019m stuck in a loop. Nothing changes.",
+        "output": "Repetition can feel suffocating. What\u2019s one tiny shift you could make to disrupt the pattern?"
+    },
+    {
+        "input": "I\u2019m scared of failing at this new project. What if I\u2019m not good enough?",
+        "output": "Fear of failure can be paralyzing. What\u2019s one small step you can take to build confidence in your abilities?"
+    },
+    {
+        "input": "I  feel like I\u2019m losing control over everything.",
+        "output": "That lack of control must feel overwhelming. What\u2019s one thing within your power to focus on right now?"
+    },
+    {
+        "input": "I\u2019m terrified of making the wrong decision.",
+        "output": "Decisions can feel heavy when we fear regret. What\u2019s your gut telling you, beneath the fear?"
+    },
+    {
+        "input": "I can\u2019t stop thinking about what might go wrong.",
+        "output": "Our minds often fixate on the negative. What\u2019s a possible positive outcome you haven\u2019t considered yet?"
+    },
+    {
+        "input": "I feel like I\u2019m walking on eggshells all the time.",
+        "output": "That constant tension is exhausting. What would it feel like to let yourself step freely, even for a moment?"
+    },
+    {
+        "input": "I feel invisible, like no one really sees me.",
+        "output": "Being unseen is deeply painful. What\u2019s one way you could show up for yourself in this moment?"
+    },
+    {
+        "input": "I don\u2019t have anyone to talk to about this.",
+        "output": "It\u2019s hard to carry things alone. What\u2019s stopping you from reaching out to someone you trust?"
+    },
+    {
+        "input": "I feel like I don\u2019t belong anywhere.",
+        "output": "Belonging is a fundamental need. What\u2019s a community or space where you\u2019ve felt even a little connection?"
+    },
+    {
+        "input": "I\u2019m surrounded by people, but I still feel alone.",
+        "output": "Loneliness in a crowd is so isolating. What kind of connection are you craving right now?"
+    },
+    {
+        "input": "I\u2019ve been ghosted by someone I cared about.",
+        "output": "Being ignored can feel like a rejection of your worth. How are you taking care of yourself through this?"
+    },
+    {
+        "input": "I\u2019m so angry, I feel like I could explode.",
+        "output": "Anger can feel all-consuming. What\u2019s a safe way you can release that energy right now?"
+    },
+    {
+        "input": "I can\u2019t stop replaying the argument in my head.",
+        "output": "Rumination keeps us stuck. What\u2019s one thing you wish you could say to the other person?"
+    },
+    {
+        "input": "I\u2019m furious at myself for making the same mistake again.",
+        "output": "Self-directed anger is tough. How might you reframe this as an opportunity for growth?"
+    },
+    {
+        "input": "I feel like no one listens to me.",
+        "output": "Being unheard is frustrating. What\u2019s one way you could express your needs more clearly?"
+    },
+    {
+        "input": "I\u2019m angry at the world for being so unfair.",
+        "output": "It\u2019s okay to feel that way. What\u2019s one small action you can take to create fairness in your corner of the world?"
+    },
+    {
+        "input": "I feel guilty for saying no to someone.",
+        "output": "Saying no can feel uncomfortable. How might you reframe it as an act of self-respect?"
+    },
+    {
+        "input": "I\u2019m ashamed of my past mistakes.",
+        "output": "Shame can weigh heavily. What\u2019s one way you\u2019ve grown since then?"
+    },
+    {
+        "input": "I feel guilty for prioritizing myself.",
+        "output": "Self-prioritization isn\u2019t selfish\u2014it\u2019s necessary. What\u2019s one benefit of taking care of yourself?"
+    },
+    {
+        "input": "I can\u2019t forgive myself for hurting someone.",
+        "output": "Self-forgiveness is a journey. What\u2019s one step you could take to make amends or heal?"
+    },
+    {
+        "input": "I feel like I\u2019m a bad person for what I did.",
+        "output": "Actions don\u2019t define your worth. What\u2019s one way you can learn from this and move forward?"
+    },
+    {
+        "input": "I\u2019m overwhelmed by my kids\u2019 constant demands.",
+        "output": "Parenting is relentless. What\u2019s one way you can carve out a moment for yourself today?"
+    },
+    {
+        "input": "I feel like I\u2019m failing as a parent.",
+        "output": "Parenting comes with so much pressure. What\u2019s one thing you\u2019re doing well, even if it feels small?"
+    },
+    {
+        "input": "My child is struggling, and I don\u2019t know how to help.",
+        "output": "It\u2019s hard to see someone you love in pain. What\u2019s one way you can show up for them right now?"
+    },
+    {
+        "input": "I\u2019m constantly arguing with my teenager.",
+        "output": "Teen years can be tough. What\u2019s one thing you admire about your child, even in the conflict?"
+    },
+    {
+        "input": "I feel guilty for not spending enough time with my family.",
+        "output": "Guilt often comes with juggling responsibilities. What\u2019s one small way to connect with them today?"
+    },
+    {
+        "input": "I\u2019m stuck in a job I hate, but I\u2019m scared to leave.",
+        "output": "Change is scary, but so is staying stuck. What\u2019s one skill or interest you\u2019d like to explore outside this job?"
+    },
+    {
+        "input": "I feel like I\u2019m not advancing in my career.",
+        "output": "Career plateaus are frustrating. What\u2019s one step you could take to reignite your passion or progress?"
+    },
+    {
+        "input": "I\u2019m terrified of public speaking at work.",
+        "output": "Public speaking is a common fear. What\u2019s one small way you could prepare to feel more confident?"
+    },
+    {
+        "input": "I feel undervalued at my job.",
+        "output": "Feeling unseen is demoralizing. What\u2019s one way you could advocate for your contributions?"
+    },
+    {
+        "input": "I\u2019m torn between ambition and work-life balance.",
+        "output": "That tension is real. What\u2019s one boundary you could set to honor both parts of yourself?"
+    },
+    {
+        "input": "I\u2019m struggling with chronic pain, and it\u2019s draining me.",
+        "output": "Chronic pain can feel all-encompassing. What\u2019s one small way you can nurture yourself today?"
+    },
+    {
+        "input": "I\u2019m scared of getting bad news from the doctor.",
+        "output": "Health anxiety is so real. What\u2019s one grounding technique that helps you stay present?"
+    },
+    {
+        "input": "I feel guilty for not taking better care of my health.",
+        "output": "Guilt can be paralyzing. What\u2019s one tiny step you could take toward self-care today?"
+    },
+    {
+        "input": "I\u2019m overwhelmed by all the health advice out there.",
+        "output": "Information overload is real. What\u2019s one thing your body is telling you it needs right now?"
+    },
+    {
+        "input": "I\u2019m scared of aging and losing my independence.",
+        "output": "Aging can bring up many fears. What\u2019s one way you can celebrate your resilience and wisdom?"
+    },
+    {
+        "input": "I\u2019ve lost my passion for things I used to love.",
+        "output": "Losing passion can feel disorienting. What\u2019s one small way you could reconnect with joy?"
+    },
+    {
+        "input": "I\u2019m scared to share my creative work with others.",
+        "output": "Vulnerability is hard. What\u2019s one thing you love about your work, regardless of others\u2019 opinions?"
+    },
+    {
+        "input": "I feel like I\u2019m not good enough to pursue my dreams.",
+        "output": "Self-doubt can be paralyzing. What\u2019s one small step you could take toward your dream today?"
+    },
+    {
+        "input": "I\u2019m stuck in a creative rut.",
+        "output": "Creative blocks are frustrating. What\u2019s one thing that inspires you, even outside your craft?"
+    },
+    {
+        "input": "I feel guilty for spending time on my hobbies.",
+        "output": "Hobbies are essential for joy. How might you reframe this as an investment in your well-being?"
+    },
+    {
+        "input": "I feel disconnected from my faith.",
+        "output": "Spiritual disconnection can be unsettling. What\u2019s one practice or memory that once brought you peace?"
+    },
+    {
+        "input": "I\u2019m questioning everything I used to believe.",
+        "output": "Questioning is part of growth. What\u2019s one value or principle that still feels true to you?"
+    },
+    {
+        "input": "I feel guilty for not practicing my faith more.",
+        "output": "Guilt can cloud spirituality. What\u2019s one small way you can reconnect without pressure?"
+    },
+    {
+        "input": "I\u2019m scared of what happens after death.",
+        "output": "Mortality is a universal fear. What\u2019s one way you can focus on living fully today?"
+    },
+    {
+        "input": "I feel like I\u2019ve lost my sense of purpose.",
+        "output": "Purpose can feel elusive. What\u2019s one thing that brings you a sense of meaning, even if small?"
+    },
+    {
+        "input": "I\u2019m scared of being judged by others.",
+        "output": "Fear of judgment is so real. What\u2019s one thing you\u2019d do if you weren\u2019t worried about others\u2019 opinions?"
+    },
+    {
+        "input": "I feel like I don\u2019t fit in anywhere.",
+        "output": "Belonging is a deep need. What\u2019s one space or group where you\u2019ve felt even a little acceptance?"
+    },
+    {
+        "input": "I\u2019m scared to speak up in groups.",
+        "output": "Group dynamics can feel intimidating. What\u2019s one thing you\u2019d like to share, even if it feels small?"
+    },
+    {
+        "input": "I feel like I\u2019m always the odd one out.",
+        "output": "Feeling different can be isolating. What\u2019s one quality about yourself that you value, even if others don\u2019t?"
+    },
+    {
+        "input": "I\u2019m scared of rejection, so I avoid relationships.",
+        "output": "Rejection is painful. What\u2019s one small step you could take to open yourself up to connection?"
+    }
+]
